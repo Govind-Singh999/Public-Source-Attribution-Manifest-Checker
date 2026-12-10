@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "id": "a",
+      "repository": "example/tool",
+      "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "usage": "reference",
+      "notice": null
+    },
+    {
+      "id": "b",
+      "repository": "example/other",
+      "revision": null,
+      "usage": "copied",
+      "notice": null
+    }
+  ]
+}

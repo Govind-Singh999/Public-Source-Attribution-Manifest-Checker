@@ -1,0 +1,18 @@
+Local execution: Python 3.13.5 on Linux
+test_case_01 (test_main.UtilityTests.test_case_01) ... ok
+test_case_02 (test_main.UtilityTests.test_case_02) ... ok
+test_case_03 (test_main.UtilityTests.test_case_03) ... ok
+test_case_04 (test_main.UtilityTests.test_case_04) ... ok
+test_case_05 (test_main.UtilityTests.test_case_05) ... ok
+test_case_06 (test_main.UtilityTests.test_case_06) ... ok
+test_case_07 (test_main.UtilityTests.test_case_07) ... ok
+test_case_08 (test_main.UtilityTests.test_case_08) ... ok
+test_cli_bad_json (test_main.UtilityTests.test_cli_bad_json) ... ok
+test_cli_demo (test_main.UtilityTests.test_cli_demo) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.373s
+
+OK
+
+CLI example: matched expected JSON. Remote CI not executed.

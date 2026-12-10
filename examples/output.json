@@ -1,0 +1,14 @@
+{
+  "sources": 2,
+  "complete_metadata": 1,
+  "findings": [
+    {
+      "id": "b",
+      "missing": [
+        "pinned_revision",
+        "notice"
+      ]
+    }
+  ],
+  "redistribution_cleared": false
+}
